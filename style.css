@@ -1,0 +1,481 @@
+article {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+    display: flex;
+    
+}
+h1 {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.6;                   
+    word-break: keep-all;
+}
+
+h1, h2 {
+    font-weight: 700;        
+    letter-spacing: -0.5px;  
+    color: #2c3e50;          
+}
+
+.storage {
+    width: 100vw;
+    height: 15vh;    
+    position: absolute;
+    top: 15vh;         
+    left: 0;
+    background-color: #467352; 
+}
+    .win1 {
+        background-color: #D3ECF2;
+        width: 30%;
+        height: 10%;
+        position: absolute;
+        top: 0%;
+        left: 10%;
+}
+
+    .win2 {
+        background-color: #D3ECF2;
+        width: 30%;
+        height: 10%;
+        position: absolute;
+        top: 0%;
+        right: 10%;
+    }
+
+    .dry1 {
+        background-color: #BDBDBD;
+        position: absolute;
+        width: 25%;
+        height: 50%;
+        top: 30%;
+        left: 12.5%;
+    }
+
+    .dry2 {
+        background-color: #BDBDBD;
+        position: absolute;
+        width: 25%;
+        height: 50%;
+        top: 30%;
+        right: 12.5%;
+    }
+
+.study {
+    width: 100vw;
+    height: 25vh;    
+    position: absolute;
+    top: 30vh;      
+    left: 0;
+    background-color: #AD997F;
+}
+    .ct {
+        background-color: #FFEF78;
+        position: absolute;
+        width: 90%;
+        height: 8%;
+        left: 5%;
+        top: 3%;
+    }
+
+    .bwin {
+        background-color: #D3ECF2;
+        position: absolute;
+        width: 90%;
+        height: 3%;
+        left: 5%;
+        top: 0%;
+    }
+
+    .chair1 {
+        background-color: #212854;
+        color: white;
+        position: absolute;
+        width: 3%;
+        height: 25%;
+        left: 15%;
+        top: 40%;
+        border-radius: 40%;
+        z-index: 10;
+    }
+      .chair11{
+        background-color: #212854;
+        color: white;
+        position: absolute;
+        width: 2%;
+        height: 15%;
+        left: 17%;
+        top: 44%;
+        border-radius: 40%;
+
+    }
+
+    .chair2 {
+        background-color: #212854;
+        color: white;
+        position: absolute;
+        width: 3%;
+        height: 25%;
+        right: 15%;
+        top: 40%;
+        border-radius: 40%;
+        z-index: 10;
+    }
+
+    .chair22{
+        background-color: #212854;
+        color: white;
+        position: absolute;
+        width: 2%;
+        height: 15%;
+        right: 17%;
+        top: 44%;
+        border-radius: 40%;
+
+    }
+
+    .desk1 {
+        background-color: #C9BBAD;
+        position: absolute;
+        width: 12%;
+        height: 95%;
+        left: 0;
+        top: 15%;
+    }
+
+    .desk2 {
+        background-color: #C9BBAD;
+        position: absolute;
+        width: 12%;
+        height: 95%;
+        right: 0;
+        top: 15%;
+    }
+
+    .book1 {
+        background-color: #C9BBAD;
+        border: 2px solid black;
+        position: absolute;
+        width: 5%;
+        height: 40%;
+        left: 0;
+        top: 15%;
+    }
+
+    .book2 {
+        background-color: #C9BBAD;
+        border: 2px solid black;
+        position: absolute;
+        width: 5%;
+        height: 40%;
+        right: 0;
+        top: 15%;
+    }
+
+    .air {
+        background-color: white;
+        position: absolute;
+        width: 3%;
+        height: 40%;
+        left: 0;
+        bottom: 0%;
+    }
+
+    .sp {
+        background-color: #DEDEDE;
+        position: absolute;
+        width: 10%;
+        height: 30%;
+        left: 45%;
+        top: 40%;
+        border-radius: 100%;
+    }
+
+
+.sleep {
+    width: 100vw;
+    height: 25vh;    
+    position: absolute;
+    top: 55vh;       
+    left: 0;
+    background-color: #AD997F; 
+}
+
+    .bed1 {
+        position: absolute; 
+        width: 20%;
+        height: 80%; 
+        background-color: #2F53A1; 
+        color: white;
+        top: 10%;
+        left: 0;
+}
+    
+    .frame1 {
+        position: absolute;
+        background-color: #614011;
+        width: 20%;
+        height: 10%;
+        top: 0;
+        left: 0;
+    }
+
+    .frame2 {
+        position: absolute;
+        background-color: #614011;
+        width: 20%;
+        height: 10%;
+        bottom: 0;
+        left: 0;
+    }
+    .bed2 {
+        position: absolute; 
+        width: 20%;
+        height: 80%; 
+        background-color: #F5E998; 
+        top: 10%;
+        right: 0;
+}
+    .frame3 {
+        position: absolute;
+        background-color: #614011;
+        width: 20%;
+        height: 10%;
+        bottom: 0;
+        right: 0;
+    }
+
+    .frame4 {
+        position: absolute;
+        background-color: #614011;
+        width: 20%;
+        height: 10%;
+        top: 0;
+        right: 0;
+    }
+
+    .bg1 {
+        background-color: #FCF2F2;
+        position: absolute;
+        width: 15%;
+        height: 15%;
+        left: 2%;
+        top: 15%;
+        border-radius: 30%;
+    }
+
+    .bg2 {
+        background-color: #E8B73A;
+        position: absolute;
+        width: 15%;
+        height: 15%;
+        right: 2%;
+        top: 15%;
+        border-radius: 30%;
+    }
+
+    .sp1 {
+        background-color: white;
+        position: absolute;
+        width: 5%;
+        height: 10%;
+        bottom: 20%;
+        left: 25%;
+        border-radius: 20%;
+
+    }
+
+    .sp2 {
+        background-color: white;
+        position: absolute;
+        width: 5%;
+        height: 10%;
+        bottom: 40%;
+        left: 25%;
+        border-radius: 20%;
+
+
+
+    }
+
+    .sp3 {
+        background-color: #FFBAC8;
+        position: absolute;
+        width: 2.8%;
+        height: 10%;
+        bottom: 20%;
+        left: 25%;
+        border-radius: 20%;
+    }  
+
+    .sp4 {
+        background-color: #FFBAC8;
+        position: absolute;
+        width: 2.8%;
+        height: 10%;
+        bottom: 40%;
+        left: 25%;
+        border-radius: 20%;
+    }  
+
+    .sp5 {
+        background-color: white;
+        position: absolute;
+        width: 5%;
+        height: 10%;
+        bottom: 20%;
+        right: 25%;
+        border-radius: 20%;
+
+    }
+
+    .sp6 {
+        background-color: white;
+        position: absolute;
+        width: 5%;
+        height: 10%;
+        bottom: 40%;
+        right: 25%;
+        border-radius: 20%;
+    }
+
+    .sp7 {
+        background-color: #FFBAC8;
+        position: absolute;
+        width: 2.8%;
+        height: 10%;
+        bottom: 20%;
+        right: 25%;
+        border-radius: 20%;
+    }  
+
+    .sp8 {
+        background-color: #FFBAC8;
+        position: absolute;
+        width: 2.8%;
+        height: 10%;
+        bottom: 40%;
+        right: 25%;
+        border-radius: 20%;
+    }  
+
+    .entrance {
+        width: 100vw;
+        height: 20vh;    
+        position: absolute;
+        top: 80vh;        
+        left: 0;
+        background-color: #AD997F;
+    }
+
+        .sb {
+            background-color: #8F784C;
+            width: 10%;
+            height: 100%;
+            position: absolute;
+            bottom: 0;
+            left: 0;
+
+        }
+
+        .hg {
+            background-color: #E0DEDE;
+            width: 20%;
+            height: 90%;
+            position: absolute;
+            top: 0;
+            left: 10%;
+        }
+
+        .door {
+            background-color: #A6A6A6;
+            width: 20%;
+            height: 10%;
+            position: absolute;
+            bottom: 0;
+            left: 10%;
+        }
+
+        .mirror {
+            background-color: #D3ECF2;
+            width: 15%;
+            height: 10%;
+            position: absolute;
+            bottom: 0;
+            left: 40%;
+        }
+
+        .bb1 {
+            background-color: #D9D8C7;
+            width: 10%;
+            height: 30%;
+            position: absolute;
+            bottom: 0%;
+            right: 20%;
+
+        }
+        .bb1-1 {
+            background-color: #D9D8C7;
+            width: 1%;
+            height: 10%;
+            position: absolute;
+            bottom: 7%;
+            right: 30%;
+            border-radius: 30%;
+        }
+
+        .bb1-2 {
+            background-color: #D9D8C7;
+            width: 1%;
+            height: 10%;
+            position: absolute;
+            bottom: 7%;
+            right: 19%;
+            border-radius: 30%;
+        }
+
+        .bb2 {
+            background-color: #F0EACC;
+            width: 5%;
+            height: 30%;
+            position: absolute;
+            bottom: 0;
+            right: 10%;
+        }
+
+        .bb1-3 {
+            background-color: #F0EACC;
+            width: 1%;
+            height: 10%;
+            position: absolute;
+            bottom: 7%;
+            right: 15%;
+            border-radius: 30%;
+        }
+
+       .bb1-4 {
+            background-color: #F0EACC;
+            width: 1%;
+            height: 10%;
+            position: absolute;
+            bottom: 7%;
+            right: 9%;
+            border-radius: 30%;
+        }
+
+        .clothes {
+            background-color: #8F784C;
+            width: 15%;
+            height: 60%;
+            bottom: 40%;
+            right: 0;
+            position: absolute;
+        }
+
+
